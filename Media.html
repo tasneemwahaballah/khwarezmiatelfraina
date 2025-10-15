@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>صور وفيديوهات - خوارزميات الفراعنة</title>
+  <style>
+  
+  
+    /* شريط التنقل */
+    .navbar {
+      background-color: #000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 30px;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      box-sizing: border-box;
+    }
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+      margin: 0;
+      padding: 0;
+    }
+    .navbar ul li a {
+      text-decoration: none;
+      color: white;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+    .navbar ul li a:hover {
+      color: gold;
+    }
+    .logo {
+      width: 60px;
+      height: 60px;
+    }
+    /* قسم الميديا */
+    .media-section {
+      padding: 100px 30px 30px;
+      text-align: right;
+    }
+    .media-section h1 {
+      font-size: 28px;
+      color: #222;
+      margin-bottom: 20px;
+    }
+    .media-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    .media-item img,
+    .media-item iframe {
+      width: 100%;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+     .back-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #000;   /* أسود */
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background-color: gold;   /* لما تمرري يبقى دهبي */
+  color: black;             /* النص يتغير أسود */
+}
+
+  </style>
+</head>
+<body>
+
+  <div class="navbar">
+    <img src="horas.jpg.png" alt="روبوت" class="logo">
+    <ul>
+      <li><a href="Link 2.html">روابط</a></li>
+      <li><a href="Media 2.html">صور وفيديوهات</a></li>
+    </ul>
+  </div>
+
+  <div class="media-section"></div>
+    <h1>📸 صور وفيديوهات</h1>
+    <div class="media-grid"></div>
+      <div class="media-item">
+        <img src="https://i.postimg.cc/sxyKg0v7/Pin-Down-io-paulanardin-1758647867.jpg" alt="صورة 1">
+      </div>
+      <br><br>
+      <div class="media-item">
+        <img src="https://i.postimg.cc/k4B8q1VZ/Copilot-20250924-191641.png" alt="صورة 2">
+      </div>
+      <br><br>
+      <div class="media-item">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/kJFzM7ucSuc?si=70lTbdh94f1O1jeT"
+        title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+      </div>
+      <br><br>
+      <div class="media-item"><iframe width="560" height="315" src="How to use the app.mp4"frameborder="0" allowfullscreen></iframe>
+      </div>
+      <br><br>
+  <div style="text-align:center; margin: 50px 0;">
+  <a href="index . html 022.html" class="back-btn">الرجوع إلى الرئيسية</a>
+</div>
+</body>
+</html>

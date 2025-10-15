@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>خوارزميات الفراعنة</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      direction: center;
+    }
+    /* شريط التنقل */
+    body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  text-align: center;  /* كل النصوص والعناوين في النص */
+}
+
+/* العناوين */
+h1, h2, h3 {
+  text-align: center !important; /* يخلي العنوان في النص غصب عن أي حاجة */
+  margin: 20px auto;
+}
+
+    .navbar {
+      background-color: #000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 30px;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      box-sizing: border-box;
+    }
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+      margin: 0;
+      padding: 0;
+    }
+    .navbar ul li {
+      display: inline;
+    }
+    .navbar ul li a {
+      text-decoration: none;
+      color: white;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+    .navbar ul li a:hover {
+      color: gold;
+    }
+    /* اللوجو */
+    .logo {
+      width: 60px;
+      height: 60px;
+    }
+    .main-img {
+  width: 80%;        /* تاخد 80% من عرض الشاشة (مش العرض كله) */
+  max-width: 600px;  /* أقصى عرض للصورة عشان متكبرش قوي */
+  height: auto;      /* تحافظ على التناسق */
+  display: block;    /* تخلي الصورة لوحدها في السطر */
+  margin: 15px auto; /* تخليها في النص + مسافة من فوق وتحت */
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    h1 {
+      direction: rtl;
+      text-align: right;
+      margin: 30px 0;
+      font-size: 45px;
+      font-family: 'Lateef', cursive;
+      background: linear-gradient(45deg, #c7971e, #ffd700, #b8860b);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 0 10px rgba(255, 215, 0, 0.7),
+                   0 0 20px rgba(255, 215, 0, 0.5),
+                   0 0 30px rgba(184, 134, 11, 0.8);
+      animation: glow 3s infinite alternate;
+    }
+    @keyframes glow {
+      0% {
+        text-shadow: 0 0 5px rgba(255, 215, 0, 0.5),
+                     0 0 15px rgba(255, 215, 0, 0.4),
+                     0 0 25px rgba(184, 134, 11, 0.6);
+      }
+      100% {
+        text-shadow: 0 0 15px rgba(255, 215, 0, 0.9),
+                     0 0 30px rgba(255, 215, 0, 0.7),
+                     0 0 45px rgba(184, 134, 11, 1);
+      } 
+    }
+    .link {
+        width: 100%;      /* تاخد العرض كله */
+        height: auto;     /* تحافظ على التناسق */
+        display: block;   /* تمنع المسافات البيضاء */
+        margin: 10px 0; 
+        border-radius: 15px;
+      
+    }
+    .article {
+      max-width: 900px;
+      direction: rtl;
+      line-height: 2;
+      font-size: 22px;
+      color: #0d1b2a;
+      font-family: 'Lateef', cursive;
+      margin: 30px auto;
+    }
+    .article h2 {
+      font-size: 28px;
+      color: #0d1b2a;
+    }
+    .style-link {
+      display: inline-block;
+      padding: 8px 16px;
+      background-color: black;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 22px;
+      transition: 0.3s;
+    }
+    .style-link:hover {
+      background-color: gold;
+      color: black;
+    }
+    .par {
+      direction: center;
+      line-height: 2;
+      font-size: 40px;
+      font-family: 'Lateef', cursive;
+      text-align: right;
+      margin: 20px 30px;
+    }
+     .media-item img,
+    .media-item iframe {
+      width: 100%;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .navbar-title {
+  color: gold;
+  font-size: 40px;
+  font-weight: bold;
+}
+.art{
+  max-width: 900px;
+      direction: rtl;
+      line-height: 2;
+      font-size: 22px;
+      color: #062547;
+      font-family: 'Lateef', cursive;
+      margin: 30px auto;
+}
+.art h2{
+  font-size: 28px;
+      color: #0d1b2a;
+}
+    
+  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Lateef&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="navbar">
+    <img src="horas.jpg.png" alt="روبوت" class="logo">
+    <span class="navbar-title">خوارزميات الفراعنة</span>
+    <ul>
+      <li><a href="Link 2.html">روابط</a></li>
+      <li><a href="Media 2.html">صور وفيديوهات</a></li>
+    </ul>
+  </div>
+
+  <br><br><br><br>
+
+  <h1>مخطوطات المستقبل من الماضي ..... خوارزميات العرب</h1>
+
+  <section id="media">
+    <img src="https://i.postimg.cc/sxyKg0v7/Pin-Down-io-paulanardin-1758647867.jpg" class="main-img"> 
+  </section>
+
+  <div class="article">
+    <h2>
+      في عصر الرقمنة، أصبح الذكاء الاصطناعي شريكًا حقيقيًا في حفظ التراث العربي. من خلال تقنيات تحليل النصوص، والتعرف على الصور، وترميم المخطوطات القديمة، يمكن للـ AI أن يحمي الكنوز الثقافية العربية من الفقدان، ويوفر الوصول إليها بسهولة للباحثين والأجيال القادمة. فهو لا يقتصر على جمع البيانات فحسب، بل يساعد أيضًا في إحياء التراث بطريقة ذكية تجمع بين الأصالة والحداثة، ليبقى الإرث العربي حيًا ومتجددًا عبر الزمن.     
+    </h2>
+  </div>
+   
+  <h1>رقمنة الأسرار الفرعونية .... الخوارزميات الفرعونيه</h1>
+
+  <section id="media">
+    <img src="https://i.postimg.cc/k4B8q1VZ/Copilot-20250924-191641.png" class="link">
+  </section>
+
+  <div class="article">
+    <h2>
+      في ظل التطور التكنولوجي السريع، أصبح الذكاء الاصطناعي أداة محورية في صون التراث المصري وإعادة إحيائه. 
+      فمن خلال تقنيات التعرف على الصور، يمكن مسح التماثيل والنقوش الهيروغليفية بدقة عالية وتحويلها إلى نماذج رقمية ثلاثية الأبعاد، تحفظها من عوامل التعرية والزمن. 
+      كما يساهم الذكاء الاصطناعي في ترميم المخطوطات القديمة عبر خوارزميات قادرة على ملء الفراغات وإعادة الألوان المفقودة بطريقة أقرب ما تكون إلى الأصل.
+    </h2>
+    <h2>
+      ولا يقف دوره عند حدود الحفظ، بل يتعداها إلى نشر التراث للعالم أجمع؛ حيث يمكن للزائر اليوم أن يتجول افتراضيًا داخل الأهرامات أو المتاحف باستخدام تقنيات الواقع المعزز والواقع الافتراضي المدعومة بالذكاء الاصطناعي. 
+      وهكذا يجمع بين الأصالة والحداثة، ليمنح الأجيال الجديدة وسيلة عصرية للتواصل مع حضارتهم العريقة، ويحافظ على الإرث المصري حيًا نابضًا بالحياة في ذاكرة الإنسانية.
+    </h2>
+  </div> 
+  <div class="media-item">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/kJFzM7ucSuc?si=70lTbdh94f1O1jeT"
+        title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+      </div> 
+  <div class="par">
+    <h2>لمزيد من المعلومات حول هذا الموضوع، اضغط</h2>
+  </div>
+  <div>
+
+    <a href="https://arrafid.ae/Article-Preview?I=I5%2B4Nmk0Ung%3D&m=5U3QQE93T%2F0%3D&utm_source=chatgpt.com" class="style-link">هنا</a>
+
+  </div>
+  <div class="par"><h2>وهنا مقال ويكيبيديا عن السياحة في مصر</h2></div>
+  <div><a href="https://ar.wikipedia.org/wiki/السياحة_في_مصر" target="_blank" class="style-link">
+      مقال ويكيبيديا عن السياحة في مصر
+    </a></div>
+    <div class="art"><h2>ولم تقتصر هذه الصفحه علي تلك المقالات والصور  فقط ' بل قمنا أيضا بإنشاء تطبيق للهاتف يتحدث عن تراث مصر ' ويقدم التطبيق رحلة تعلم تفاعليه وسهله حيث أن هذا التطبيق به كل شيء يمكن أن يسهل رحلة معرفة التراث المصر بداية من الخريطة التي يوجد بها كل مدن ومحافظات التراث المصري وعادات شعب مصر وطوائفها ' وصولا الي اللعبه التافعليه التي تضمن أسئله سهلة و تفاعليه لتجربة ما تعلمت واكتساب معلومات جديده.</h2></div>
+    <div class="par"><h2>وهذا هو رابط تحميل التطبيق</h2></div>
+    <div><a href="https://drive.google.com/drive/folders/1OpVj40xoIxU7KF1ssqnDK0YA5hAZeUpN?dmr=1&ec=wgc-drive-hero-goto" class="style-link">هنا</a></div>
+    <br><br>
+    <div class="par"><h2>وهنا فيديو يشرح كيفية تنزيل التطبيق علي أجهرتكم المحمولة</h2></div>
+    <br><br>
+    <div class="media-item"><iframe width="560" height="315" src="How to use the app.mp4"frameborder="0" allowfullscreen></iframe></div>
+</body>
+</html>
+
